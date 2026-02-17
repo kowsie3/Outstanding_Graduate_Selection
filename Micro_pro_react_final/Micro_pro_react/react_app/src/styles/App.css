@@ -1,0 +1,918 @@
+/* src/styles/App.css */
+:root {
+  --primary-color: #1d2671;
+  --secondary-color: #c33764;
+  --success-color: #198754;
+  --warning-color: #ffc107;
+  --danger-color: #dc3545;
+}
+
+/* Navbar Styling */
+.navbar {
+  padding: 1rem;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)) !important;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.navbar-brand {
+  font-size: 2.8rem !important;
+  font-weight: 900 !important;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #ffdd00, #ffffff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 15px rgba(255, 221, 0, 0.8);
+  margin: auto;
+  transition: all 0.3s ease;
+}
+
+.navbar-brand:hover {
+  transform: scale(1.08);
+  text-shadow: 0 0 20px rgba(255,255,255,0.9), 0 0 30px rgba(255,215,0,0.9);
+}
+
+/* Hero Section */
+.hero-section {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0; left: 0;
+  height: 100%; width: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+  padding: 20px;
+  animation: fadeInUp 1.5s ease;
+}
+
+.hero-content h1 {
+  font-size: 4rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  background: linear-gradient(90deg, #ffdd00, #ffffff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 35px;
+  text-shadow: 1px 1px 8px rgba(0,0,0,0.7);
+}
+
+.btn-custom {
+  font-size: 1.2rem;
+  padding: 14px 34px;
+  border-radius: 50px;
+  font-weight: bold;
+  background: #ffd700;
+  color: #000;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-custom:hover {
+  transform: scale(1.08);
+  background: #fff;
+  color: #000;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Page Content */
+.page-content {
+  flex: 1;
+  padding: 20px;
+  padding-top: 100px;
+}
+
+/* Card Styles */
+.card {
+  border-radius: 15px;
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.15);
+  margin-bottom: 25px;
+  border: none;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-header {
+  border-radius: 15px 15px 0 0;
+  text-align: center;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  padding: 15px;
+}
+
+.card-header h3 {
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 0;
+  font-size: 1.4rem;
+}
+
+/* Login Styles */
+.login-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  padding-top: 100px;
+}
+
+.admin-icon {
+  font-size: 3rem;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+}
+
+.login-instructions {
+  background-color: #fff8e1;
+  border-left: 4px solid var(--warning-color);
+  padding: 15px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+/* Form Styles */
+.form-label {
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 8px;
+}
+
+.form-control {
+  border-radius: 8px;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  transition: all 0.3s;
+}
+
+.form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 0.25rem rgba(29, 38, 113, 0.25);
+}
+
+/* Gender Options */
+.gender-options {
+  display: flex;
+  gap: 10px;
+}
+
+.gender-option {
+  flex: 1;
+  text-align: center;
+  padding: 10px;
+  border: 2px solid #dee2e6;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.gender-option:hover {
+  border-color: #0d6efd;
+}
+
+.gender-option.selected {
+  border-color: #0d6efd;
+  background-color: #e8f4ff;
+}
+
+.gender-option input {
+  display: none;
+}
+
+/* Status Messages */
+.status-message {
+  padding: 10px;
+  margin-top: 15px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.status-success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.status-error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* Dashboard Styles */
+.student-info-card {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+.student-detail {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.student-detail-label {
+  font-weight: bold;
+  width: 120px;
+}
+
+.stat-card {
+  text-align: center;
+  padding: 20px;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.stat-label {
+  font-size: 1rem;
+  color: #6c757d;
+}
+
+.status-badge {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+
+.status-pending {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
+.status-approved {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.status-rejected {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+/* Upload Styles */
+.section {
+  margin-bottom: 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 15px;
+  background: #fafafa;
+}
+
+.section-title {
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #00416a;
+  display: block;
+  font-size: 1.1rem;
+}
+
+.max-marks {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 5px;
+  text-align: center;
+  padding: 5px;
+  background-color: #f8f9fa;
+  border-radius: 5px;
+}
+
+.submit-btn {
+  background: #00416a;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.submit-btn:hover {
+  background: #0073b1;
+}
+
+.upload-status {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.file-list {
+  margin-top: 10px;
+}
+
+.file-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px;
+  background: #f8f9fa;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+
+.remove-file {
+  color: #dc3545;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+/* Review Panel Styles */
+.criteria-guide {
+  background-color: #e8f4ff;
+  border-left: 4px solid #0d6efd;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+}
+
+.category-badge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.category-curricular {
+  background-color: rgba(54, 162, 235, 0.2);
+  color: #36a2eb;
+}
+
+.category-cocurricular {
+  background-color: rgba(255, 206, 86, 0.2);
+  color: #ffce56;
+}
+
+.category-extracurricular {
+  background-color: rgba(75, 192, 192, 0.2);
+  color: #4bc0c0;
+}
+
+/* NEW DASHBOARD STYLES */
+
+/* Student Info Card Improvements */
+.student-info-card {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  color: white;
+  border-radius: 15px;
+  padding: 30px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.student-detail {
+  display: flex;
+  margin-bottom: 12px;
+  align-items: center;
+}
+
+.student-detail-label {
+  font-weight: bold;
+  width: 120px;
+  opacity: 0.9;
+}
+
+/* Score Circle */
+.total-score-display {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.score-circle {
+  width: 120px;
+  height: 120px;
+  border: 4px solid rgba(255,255,255,0.3);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+}
+
+.score-number {
+  font-size: 2rem;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.score-label {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+
+/* Stat Cards Improvements */
+.stat-card {
+  transition: all 0.3s ease;
+  border: none;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin: 10px 0;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 1rem;
+  color: #6c757d;
+  font-weight: 500;
+}
+
+/* Progress Bars */
+.progress {
+  border-radius: 10px;
+}
+
+.progress-bar {
+  border-radius: 10px;
+}
+
+/* Status Badges */
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-pending {
+  background-color: #fff3cd;
+  color: #856404;
+  border: 1px solid #ffeaa7;
+}
+
+.status-approved {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.status-rejected {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* Form Improvements */
+.gender-option {
+  transition: all 0.3s ease;
+  border: 2px solid #dee2e6;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  cursor: pointer;
+  background: white;
+}
+
+.gender-option:hover {
+  border-color: #0d6efd;
+  background-color: #f8f9fa;
+}
+
+.gender-option.selected {
+  border-color: #0d6efd;
+  background-color: #e8f4ff;
+  box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.25);
+}
+
+/* Alert Improvements */
+.alert {
+  border: none;
+  border-radius: 10px;
+  padding: 15px 20px;
+}
+
+.alert-info {
+  background-color: #e8f4fd;
+  color: #0c5460;
+  border-left: 4px solid #17a2b8;
+}
+
+/* Button Improvements */
+.btn {
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  border: none;
+  box-shadow: 0 4px 15px rgba(29, 38, 113, 0.3);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(29, 38, 113, 0.4);
+}
+
+/* Table Improvements */
+.table th {
+  border-top: none;
+  font-weight: 600;
+  color: #495057;
+  background-color: #f8f9fa;
+}
+
+.table-hover tbody tr:hover {
+  background-color: rgba(13, 110, 253, 0.05);
+}
+
+/* Instructions Styles */
+.instructions {
+  background-color: #fff8e1;
+  border-left: 4px solid #ffc107;
+  padding: 15px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+}
+
+.instructions h4 {
+  margin-top: 0;
+  color: #856404;
+  font-size: 1.2rem;
+}
+
+.instructions ul {
+  padding-left: 20px;
+  margin-bottom: 0;
+}
+
+.instructions li {
+  margin-bottom: 8px;
+}
+
+/* Search Section */
+.search-section {
+  background-color: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  margin-bottom: 25px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbar-brand {
+    font-size: 2rem !important;
+  }
+  
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+  
+  .hero-content p {
+    font-size: 1rem;
+  }
+  
+  .gender-options {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .page-content {
+    padding-top: 120px;
+  }
+  
+  .student-detail {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .student-detail-label {
+    width: auto;
+    margin-bottom: 4px;
+  }
+  
+  .score-circle {
+    width: 100px;
+    height: 100px;
+  }
+  
+  .score-number {
+    font-size: 1.5rem;
+  }
+  
+  .stat-number {
+    font-size: 2rem;
+  }
+}
+/* Add to src/styles/App.css */
+
+/* Student Information Items */
+.student-info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.student-info-item:last-child {
+  border-bottom: none;
+}
+
+.student-info-item strong {
+  color: #495057;
+  min-width: 150px;
+}
+
+.student-info-item span {
+  color: #6c757d;
+  text-align: right;
+}
+
+/* Score Circle Large */
+.score-circle-large {
+  width: 150px;
+  height: 150px;
+  border: 6px solid rgba(255,255,255,0.5);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  margin: 0 auto;
+}
+
+.score-number-large {
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 1;
+  color: white;
+}
+
+.score-circle-large .score-label {
+  color: rgba(255,255,255,0.9);
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
+
+/* Gradient Primary Background */
+.bg-gradient-primary {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)) !important;
+}
+
+/* Admin Feedback Styles */
+.admin-feedback {
+  max-width: 200px;
+}
+
+.feedback-text {
+  background: #f8f9fa;
+  border-left: 3px solid #17a2b8;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+/* Table Improvements */
+.table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+  color: #495057;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.table td {
+  vertical-align: middle;
+}
+
+/* Quick Action Buttons */
+.btn-outline-primary, 
+.btn-outline-success, 
+.btn-outline-info {
+  transition: all 0.3s ease;
+  border-width: 2px;
+}
+
+.btn-outline-primary:hover,
+.btn-outline-success:hover,
+.btn-outline-info:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .student-info-item {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+  
+  .student-info-item strong {
+    min-width: auto;
+    margin-bottom: 5px;
+  }
+  
+  .student-info-item span {
+    text-align: left;
+  }
+  
+  .score-circle-large {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .score-number-large {
+    font-size: 2.5rem;
+  }
+  
+  .admin-feedback {
+    max-width: 150px;
+  }
+  
+  .feedback-text {
+    font-size: 0.8rem;
+    padding: 6px 8px;
+  }
+}
+/* Student Information Items */
+.student-info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.student-info-item:last-child {
+  border-bottom: none;
+}
+
+.student-info-item strong {
+  color: #495057;
+  min-width: 160px;
+  font-weight: 600;
+}
+
+.student-info-item span {
+  color: #343a40;
+  text-align: right;
+  font-weight: 500;
+}
+
+/* Score Circle Large */
+.score-circle-large {
+  width: 150px;
+  height: 150px;
+  border: 6px solid rgba(255,255,255,0.5);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  margin: 0 auto;
+}
+
+.score-number-large {
+  font-size: 3rem;
+  font-weight: bold;
+  line-height: 1;
+  color: white;
+}
+
+.score-circle-large .score-label {
+  color: rgba(255,255,255,0.9);
+  font-size: 0.9rem;
+  margin-top: 8px;
+  font-weight: 500;
+}
+
+/* Gradient Primary Background */
+.bg-gradient-primary {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color)) !important;
+}
+
+/* Admin Feedback Styles */
+.admin-feedback {
+  max-width: 200px;
+}
+
+.feedback-text {
+  background: #f8f9fa;
+  border-left: 3px solid #17a2b8;
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: #495057;
+}
+
+/* Card Footer */
+.card-footer {
+  border-top: 1px solid rgba(0,0,0,0.125);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .student-info-item {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+  
+  .student-info-item strong {
+    min-width: auto;
+    margin-bottom: 5px;
+    font-size: 0.9rem;
+  }
+  
+  .student-info-item span {
+    text-align: left;
+    font-size: 0.95rem;
+  }
+  
+  .score-circle-large {
+    width: 120px;
+    height: 120px;
+    margin-top: 15px;
+  }
+  
+  .score-number-large {
+    font-size: 2.5rem;
+  }
+  
+  .admin-feedback {
+    max-width: 150px;
+  }
+  
+  .feedback-text {
+    font-size: 0.8rem;
+    padding: 6px 8px;
+  }
+}

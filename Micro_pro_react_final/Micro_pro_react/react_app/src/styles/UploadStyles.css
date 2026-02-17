@@ -1,0 +1,64 @@
+/* styles/UploadStyles.css */
+/* Additional upload-specific styles can be added here */
+.instructions {
+  background-color: #fff8e1;
+  border-left: 4px solid #ffc107;
+  padding: 15px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+}
+
+.instructions h4 {
+  margin-top: 0;
+  color: #856404;
+  font-size: 1.2rem;
+}
+
+.instructions ul {
+  padding-left: 20px;
+  margin-bottom: 0;
+}
+
+.instructions li {
+  margin-bottom: 8px;
+}
+
+.file-input-container {
+  position: relative;
+}
+
+.add-file-btn {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+.add-file-btn:hover {
+  background: #218838;
+}
+
+.review {
+  margin-top: 15px;
+  background: #f0f8ff;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px dashed #a0c5e3;
+}
+
+.review label {
+  font-weight: bold;
+  color: #00416a;
+}
+
+.review input {
+  width: 80px;
+  margin-left: 10px;
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
